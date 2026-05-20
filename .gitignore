@@ -1,0 +1,34 @@
+# Node / Next.js dependencies and builds
+node_modules/
+.next/
+out/
+build/
+dist/
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local environment configuration
+.env
+.env.local
+.env*.local
+
+# Python / FastAPI backend dependencies and builds
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
